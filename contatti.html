@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contatti del Comune di Catania: indirizzo di Palazzo degli Elefanti, centralino, PEC, URP, orari e modulo di contatto."
+    />
+    <title>Contatti — Comune di Catania</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b4f6c'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='32' fill='%23faf7f2'%3EC%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="sr-only" href="#main">Salta al contenuto</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Comune di Catania — Home">
+          <svg
+            class="brand__mark"
+            viewBox="0 0 64 64"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <circle cx="32" cy="32" r="30" fill="#0b4f6c" />
+            <circle cx="32" cy="32" r="27" fill="none" stroke="#c9a227" stroke-width="2" />
+            <path
+              d="M14 42 C14 34 20 28 28 28 L40 28 C46 28 50 32 50 38 L50 44 L44 44 L44 40 L38 40 L38 44 L28 44 L28 40 L22 40 L22 44 L14 44 Z"
+              fill="#faf7f2"
+            />
+            <path
+              d="M14 36 C10 36 8 38 8 40 C8 42 10 42 12 40"
+              fill="none"
+              stroke="#faf7f2"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+            <circle cx="20" cy="34" r="1.3" fill="#0b4f6c" />
+            <rect x="30" y="14" width="4" height="14" fill="#c9a227" />
+            <polygon points="32,10 30,14 34,14" fill="#c9a227" />
+          </svg>
+          <span class="brand__text">
+            <span class="brand__eyebrow">Città di</span>
+            <span class="brand__name">Catania</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          aria-label="Apri menu di navigazione"
+        >
+          <span aria-hidden="true">☰</span>
+          <span class="sr-only">Menu</span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="servizi.html">Servizi</a></li>
+            <li><a href="contatti.html" class="is-active">Contatti</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-header">
+        <div class="container">
+          <span class="section__title-bar" aria-hidden="true"></span>
+          <h1>Contatti</h1>
+          <p>
+            Come raggiungere il Comune di Catania e tutti i riferimenti utili
+            per comunicare con l'amministrazione.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="contact-grid">
+            <!-- INFO -->
+            <div class="contact-info">
+              <h2>Palazzo degli Elefanti</h2>
+              <dl>
+                <div>
+                  <dt>Indirizzo</dt>
+                  <dd>Piazza Duomo, 1 — 95124 Catania (CT)</dd>
+                </div>
+                <div>
+                  <dt>Centralino</dt>
+                  <dd><a href="tel:+390957421111">095 742 1111</a></dd>
+                </div>
+                <div>
+                  <dt>URP — Ufficio Relazioni con il Pubblico</dt>
+                  <dd>
+                    <a href="mailto:urp@comune.catania.it"
+                      >urp@comune.catania.it</a
+                    >
+                  </dd>
+                </div>
+                <div>
+                  <dt>PEC</dt>
+                  <dd>
+                    <a href="mailto:comune.catania@pec.it"
+                      >comune.catania@pec.it</a
+                    >
+                  </dd>
+                </div>
+                <div>
+                  <dt>Orari di apertura al pubblico</dt>
+                  <dd>
+                    Lunedì – Venerdì: 9:00 – 13:00<br />
+                    Martedì e Giovedì: 15:00 – 17:00<br />
+                    Sabato e Domenica: chiuso
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- FORM -->
+            <form
+              class="contact-form"
+              action="#"
+              method="post"
+              novalidate
+              aria-label="Modulo di contatto"
+            >
+              <h2>Scrivici</h2>
+              <p class="form-note">
+                Questo modulo è dimostrativo e non invia realmente messaggi.
+              </p>
+
+              <div class="form-field">
+                <label for="nome">Nome e cognome</label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="oggetto">Oggetto</label>
+                <input type="text" id="oggetto" name="oggetto" required />
+              </div>
+
+              <div class="form-field">
+                <label for="messaggio">Messaggio</label>
+                <textarea
+                  id="messaggio"
+                  name="messaggio"
+                  rows="6"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn">Invia messaggio</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <h4>Comune di Catania</h4>
+            <p>
+              Palazzo degli Elefanti<br />
+              Piazza Duomo, 1<br />
+              95124 Catania (CT)
+            </p>
+          </div>
+          <div>
+            <h4>Contatti</h4>
+            <ul>
+              <li>Centralino: 095 742 1111</li>
+              <li>URP: urp@comune.catania.it</li>
+              <li>PEC: comune.catania@pec.it</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Collegamenti</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="servizi.html">Servizi</a></li>
+              <li><a href="contatti.html">Contatti</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>© <span id="current-year">2026</span> Comune di Catania — Sito dimostrativo</span>
+          <span>Realizzato come progetto di esempio</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
